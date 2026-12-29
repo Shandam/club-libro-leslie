@@ -4,11 +4,11 @@ export default {
   theme: {
     extend: {
       colors: {
-        papel: '#faf6ee',  // ejemplo: poné tus colores reales
+        papel: '#faf6ee',  
         tinta: '#2b2b2b',
-        oro: '#b8913b',
-        lavanda: '#E6E6FA',   // ajusta al tono que prefieras
-        violeta: '#6f03af',   // ajusta al tono que prefieras
+        oro:   '#b8913b',
+        lavanda: '#E6E6FA',   
+        violeta: '#6f03af',              
       },
       fontFamily: {
         serif: ['Georgia', 'serif'],

@@ -13,10 +13,10 @@ export default function LecturaMes() {
 
         <div>
           <p className="uppercase tracking-widest text-oro text-sm mb-3">
-            Lectura del mes
+            Lectura del 12 de enero 2027
           </p>
 
-          <h2 className="text-3xl md:text-5xl text-azul mb-6">
+          <h2 className="text-3xl md:text-5xl text-violeta mb-6">
             La ciudad de los prodigios
           </h2>
 
@@ -25,8 +25,11 @@ export default function LecturaMes() {
           </p>
 
           <p className="text-lg leading-relaxed">
-            Escribe aquí una breve sinopsis del libro. Puedes explicar
-            brevemente de qué trata sin revelar los aspectos más importantes.
+            En el período comprendido entre las dos Exposiciones Universales de Barcelona de 1888 y 1929, 
+            con el telón de fondo de una ciudad tumultuosa, agitada y pintoresca, real y ficticia, 
+            asistimos a las andanzas de Onofre Bouvila, inmigrante paupérrimo, 
+            repartidor de propaganda anarquista y vendedor ambulante de crecepelo,
+            y su ascensión a la cima del poder financiero y delictivo. LECTURALIA
           </p>
         </div>
 

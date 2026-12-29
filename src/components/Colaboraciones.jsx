@@ -5,11 +5,11 @@ export default function Colaboraciones() {
         <p className="text-center uppercase tracking-widest text-oro text-sm mb-3">
           Colaboraciones & proyectos especiales
         </p>
-        <h2 className="text-3xl md:text-5xl text-center text-rojo mb-4 ornamento">
+        <h2 className="text-3xl md:text-5xl text-center text-violeta mb-4 ornamento">
           Voces del club
         </h2>
         <p className="text-center max-w-2xl mx-auto text-tinta/80 mb-16 italic">
-          Un espacio dedicado a los proyectos literarios que nacen entre las lectoras
+          Un espacio dedicado a los proyectos literarios que nacen entre las personas participantes
           del club y que merecen ser leídos, celebrados y compartidos.
         </p>
 
@@ -22,14 +22,14 @@ export default function Colaboraciones() {
             />
           </div>
           <div>
-            <p className="uppercase tracking-widest text-oliva text-xs mb-3">
+            <p className="uppercase tracking-widest text-violeta text-xs mb-3">
               Proyecto destacado
             </p>
-            <h3 className="font-serif text-3xl md:text-4xl text-azul mb-4">
+            <h3 className="font-serif text-3xl md:text-4xl text-violeta mb-4">
               A cuentagotas y algo más…
             </h3>
             <p className="italic text-tinta/70 mb-6">
-              Un proyecto de una de nuestras participantes.
+              Un proyecto de una de nuestras participantes: Sandra Bucci.
             </p>
             <p className="text-lg leading-relaxed mb-6">
               Una obra que, como su título sugiere, se bebe despacio: textos breves,
@@ -39,7 +39,7 @@ export default function Colaboraciones() {
             </p>
             <a
               href="#"
-              className="inline-block border-2 border-rojo text-rojo hover:bg-rojo hover:text-papel font-semibold px-6 py-2 rounded-full transition-colors"
+              className="inline-block border-2 border-violeta text-violeta hover:bg-violeta hover:text-papel font-semibold px-6 py-2 rounded-full transition-colors"
             >
               Conocer el proyecto
             </a>

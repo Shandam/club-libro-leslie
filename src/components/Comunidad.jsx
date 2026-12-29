@@ -11,11 +11,11 @@ export default function Comunidad() {
   return (
     <section className="py-24 px-6 bg-beige">
       <div className="max-w-5xl mx-auto text-center">
-        <h2 className="text-3xl md:text-5xl text-azul mb-6 ornamento">
+        <h2 className="text-3xl md:text-5xl text-violeta mb-6 ornamento">
           Una comunidad sin fronteras
         </h2>
         <p className="max-w-2xl mx-auto text-lg mb-14 text-tinta/80 italic">
-          Seis países, un mismo libro abierto.
+          Varios países, un mismo libro abierto.
         </p>
         <div className="grid grid-cols-2 md:grid-cols-6 gap-6">
           {paises.map(p => (
